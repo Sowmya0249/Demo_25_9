@@ -10,5 +10,6 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	<flow name="gitdemoFlow" doc:id="f1e795f2-13ca-4582-8ffd-55f9f7b00859" >
 		<http:listener doc:name="Listener" doc:id="ffad8e48-89ff-43f4-959a-4ba98726c3a0" config-ref="HTTP_Listener_config" path="/demo"/>
 		<set-payload value='#["Git_Example"]' doc:name="Set Payload" doc:id="5863256b-4865-4bdf-b6db-0b014a9a0ca5" />
+		<set-payload value='#["2nd Commit"]' doc:name="Set Payload" doc:id="84baafa4-2383-4523-9aef-bac0b7bf18fb" />
 	</flow>
 </mule>
